@@ -3,7 +3,6 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
-using System.Windows.Forms;
 
 namespace LB3
 {
@@ -97,9 +96,9 @@ namespace LB3
             showStatistics(graphics);
             showLastActionComments(graphics);
         }
-        public void HandleKeyPress(Keys keyCode, ref bool isPlaying) // оброблення натиску кнопки під час ігрового процесу
+        public void HandleInput(char input, ref bool isPlaying) // оброблення натиску кнопки під час ігрового процесу
         {
-            actionChar = (char)keyCode;
+            actionChar = char.ToUpperInvariant(input);
 
             stopwatch.Start();
             if (actionChar == 'W' || actionChar == 'A' || actionChar == 'D' || actionChar == 'S' || actionChar == ' ')

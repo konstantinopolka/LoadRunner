@@ -39,7 +39,7 @@ namespace LB3
         private void MainForm_KeyDown(object sender, KeyEventArgs e)
         {
 
-            if (isPlaying) engine.HandleKeyPress(e.KeyCode, ref isPlaying);
+            if (isPlaying) engine.HandleInput((char)e.KeyCode, ref isPlaying);
             else
                 inMenu();
             Refresh();
