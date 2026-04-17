@@ -362,3 +362,18 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 /Фотки и видео
+
+# C++ / CMake build output
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+*.make
+*.cmake
+!CMakeLists.txt
+loadrunner
+
+# Runtime stats file (generated at runtime, not source)
+stats.txt
+
